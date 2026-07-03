@@ -1,0 +1,5 @@
+venv/
+healthcare-dataset-stroke-data.csv
+.ipynb_checkpoints/
+__pycache__/
+*.pyccd 
